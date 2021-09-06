@@ -1,1 +1,3 @@
-Welcome to the algorithm-go wiki!
+### Waylon的刷题日记
+
+可点击右方的目录打开任意 Tag 🤣
